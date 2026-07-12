@@ -2,24 +2,26 @@
 
 An AI-powered chatbot web application built using **Flask**, **Groq API**, **SQLite**, **HTML**, **CSS**, and **JavaScript**.
 
-The chatbot allows users to have intelligent conversations with an AI assistant, maintains conversation history, supports multiple chats, and remembers context within each conversation.
+The chatbot allows users to chat with an AI assistant, maintains conversation history, supports multiple conversations, and remembers context within each chat session.
 
 ---
 
-## 🚀 Features
+# 🚀 Features
 
-- 💬 Chat with AI using Groq API
+- 💬 AI Chat using Groq API
 - 🧠 Context-aware conversations
 - ➕ Create New Chat
 - 📜 View Previous Conversations
-- 💾 Store chat history using SQLite
-- 📝 Automatic conversation titles
-- ⚡ Fast and responsive interface
+- 🗑 Delete Conversations
+- 💾 SQLite Database Storage
+- 📝 Automatic Chat Titles
+- ⌛ Typing Indicator
+- ⚡ Fast & Responsive Interface
 - 🎨 ChatGPT-inspired UI
 
 ---
 
-## 🛠️ Technologies Used
+# 🛠 Technologies Used
 
 - Python
 - Flask
@@ -32,17 +34,14 @@ The chatbot allows users to have intelligent conversations with an AI assistant,
 
 ---
 
-## 📂 Project Structure
+# 📂 Project Structure
 
 ```
-AI_ChatBot/
+AI_CHATBOT/
 │
 ├── app.py
 ├── requirements.txt
-├── .env
-│
-├── database/
-│   └── chatbot.db
+├── README.md
 │
 ├── static/
 │   ├── style.css
@@ -54,46 +53,46 @@ AI_ChatBot/
 ├── utils/
 │   └── database.py
 │
-└── README.md
+└── database/
 ```
 
 ---
 
-## ⚙️ Installation
+# ⚙ Installation
 
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/AI_ChatBot.git
-```
-
-### 2. Open the project
+Clone the repository
 
 ```bash
-cd AI_ChatBot
+git clone https://github.com/Deepika29112006/AI_CHATBOT.git
 ```
 
-### 3. Create a virtual environment
+Move into the project folder
+
+```bash
+cd AI_CHATBOT
+```
+
+Create virtual environment
 
 ```bash
 python -m venv venv
 ```
 
-### 4. Activate the virtual environment
+Activate virtual environment
 
-Windows
+### Windows
 
 ```bash
 venv\Scripts\activate
 ```
 
-Mac/Linux
+### Linux / Mac
 
 ```bash
 source venv/bin/activate
 ```
 
-### 5. Install dependencies
+Install packages
 
 ```bash
 pip install -r requirements.txt
@@ -101,25 +100,25 @@ pip install -r requirements.txt
 
 ---
 
-## 🔑 API Key Setup
+# 🔑 API Key Setup
 
-Create a file named **.env**
+Create a `.env` file.
 
-Add your Groq API key
+Add:
 
-```env
-GROQ_API_KEY=your_api_key_here
+```
+GROQ_API_KEY=YOUR_GROQ_API_KEY
 ```
 
 ---
 
-## ▶️ Run the Application
+# ▶ Run
 
 ```bash
 python app.py
 ```
 
-Open your browser and visit
+Open
 
 ```
 http://127.0.0.1:5000
@@ -127,55 +126,43 @@ http://127.0.0.1:5000
 
 ---
 
-## 📌 How It Works
+# 📌 How It Works
 
 1. User enters a message.
 2. Flask receives the request.
-3. Previous conversation history is loaded from SQLite.
+3. Conversation history is loaded from SQLite.
 4. The complete conversation is sent to the Groq API.
 5. AI generates a response.
-6. User and AI messages are saved in the database.
-7. Conversation titles are generated automatically from the first user message.
+6. Both user and AI messages are stored in the database.
+7. Users can create, view, and delete conversations.
 
 ---
 
-## 📸 Features Demonstrated
+# ✅ Features Demonstrated
 
-- AI conversation
-- Context memory
+- AI Conversation
+- Context Memory
 - New Chat
 - Conversation History
-- Automatic Chat Titles
-- SQLite Database Storage
-
----
-
-## 📷 Screenshots
-
-Add screenshots of your chatbot interface here.
-
-Example:
-
-- Home Screen
-- Chat Window
-- Conversation History
-
----
-
-## 🔮 Future Improvements
-
 - Delete Conversation
-- Rename Conversation
-- AI Typing Animation
+- Automatic Chat Titles
+- Typing Indicator
+- SQLite Storage
+
+---
+
+# 🔮 Future Improvements
+
+- Rename Conversations
+- Voice Chat
 - Streaming Responses
 - User Authentication
-- Dark/Light Mode
-- Voice Chat
 - File Upload Support
+- Export Chat History
 
 ---
 
-## 👩‍💻 Author
+# 👩‍💻 Author
 
 **Deepika Uppu**
 
@@ -183,6 +170,6 @@ B.Tech CSE (AI & ML)
 
 ---
 
-## 📄 License
+# 📄 License
 
-This project is developed for educational purposes.
+Developed for educational purposes.
