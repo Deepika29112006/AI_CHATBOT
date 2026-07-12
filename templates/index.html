@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI ChatBot</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <h2>🤖 AI ChatBot</h2>
+
+        <button id="new-chat">
+            + New Chat
+        </button>
+
+        <div class="history" id="history">
+</div>
+        
+
+    </div>
+
+    <!-- Chat Area -->
+
+    <div class="chat-area">
+
+        <div id="chat-box">
+
+            <div class="bot-message">
+                Hello 👋
+                <br>
+                I'm your AI Assistant.
+            </div>
+
+        </div>
+
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="message"
+                placeholder="Type your message..."
+            >
+
+            <button id="send-btn">
+                Send
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
