@@ -96,7 +96,8 @@ def conversations():
     return jsonify([
         {
             "id": chat["id"],
-            "title": chat["title"]
+            "title": chat["title"],
+            "created_at": chat["created_at"]
         }
         for chat in chats
     ])

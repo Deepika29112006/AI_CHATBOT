@@ -91,13 +91,11 @@ def get_messages(conversation_id):
 def get_conversations():
     conn = get_connection()
 
-    rows = conn.execute(
-        """
-        SELECT *
+    rows = conn.execute("""
+        SELECT id, title, created_at
         FROM conversations
         ORDER BY created_at DESC
-        """
-    ).fetchall()
+    """).fetchall()
 
     conn.close()
 
